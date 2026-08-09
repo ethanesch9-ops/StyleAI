@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StyleAI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="container">
+    <div class="header-bar">
+      <div class="logo-chip">S</div>
+      <div>
+        <h1>StyleAI</h1>
+        <p class="subtitle">Vintage-inspired outfit picker</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <label>Where are you going?</label>
+      <select id="occasion">
+        <option value="casual">Casual</option>
+        <option value="date">Date Night</option>
+        <option value="school">School</option>
+        <option value="work">Work</option>
+        <option value="concert">Concert</option>
+      </select>
+
+      <label>What's the weather?</label>
+      <select id="weather">
+        <option value="warm">Warm</option>
+        <option value="cool">Cool</option>
+        <option value="cold">Cold</option>
+      </select>
+
+      <label>Thrift budget</label>
+      <select id="budget">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+
+      <label>Choose your style</label>
+      <select id="style">
+        <option value="vintage">Vintage</option>
+        <option value="streetwear">Streetwear</option>
+        <option value="minimal">Minimal</option>
+        <option value="athletic">Athletic</option>
+        <option value="business">Business Casual</option>
+        <option value="oldmoney">Old Money</option>
+        <option value="y2k">Y2K</option>
+        <option value="western">Western</option>
+      </select>
+
+      <button id="actionButton">Generate Outfit</button>
+    </div>
+
+    <div id="result" class="result">
+      Your outfit recommendation will appear here.
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
